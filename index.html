@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kento Yamashiro, Ph.D. student in mathematics at Nagoya University. Research interests include anabelian geometry, the theory of motives, and p-adic geometry.">
+  <meta name="color-scheme" content="light">
+  <title>Kento Yamashiro | Mathematics</title>
+  <style>
+    /* Site appearance: change the variables below to adjust colors and width. */
+    :root {
+      --ink: #20262c;
+      --muted: #59636e;
+      --accent: #264d70;
+      --line: #dce1e6;
+      --paper: #ffffff;
+      --width: 820px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 0.18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .container { max-width: var(--width); margin: 0 auto; padding: 0 32px; }
+    header { border-bottom: 1px solid var(--line); }
+    .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding-top: 22px; padding-bottom: 22px; }
+    .brand { color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 19px; text-decoration: none; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    nav a { color: var(--muted); font-size: 14px; text-decoration: none; }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    main { padding-bottom: 56px; }
+    .hero { padding-top: 62px; padding-bottom: 35px; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; line-height: 1.3; font-weight: 500; }
+    h1 { font-size: clamp(36px, 6vw, 49px); letter-spacing: -0.035em; margin: 0 0 12px; }
+    .intro { max-width: 680px; }
+    section { border-top: 1px solid var(--line); padding-top: 27px; padding-bottom: 30px; scroll-margin-top: 20px; }
+    h2 { color: var(--accent); font-size: 27px; margin: 0 0 15px; letter-spacing: -0.015em; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    .paper-summary { font-size: 14px; line-height: 1.65; color: var(--muted); margin-top: 8px; }
+    .entries { list-style: none; margin: 0; padding: 0; }
+    .entry { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; margin: 0 0 19px; }
+    .entry:last-child { margin-bottom: 0; }
+    .date { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; padding-top: 2px; }
+    .entry-title { font-weight: 600; line-height: 1.55; }
+    .entry-detail { color: var(--muted); font-size: 14px; line-height: 1.65; margin-top: 4px; }
+    .paper-title { font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 600; line-height: 1.5; }
+    .paper-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 15px; margin-top: 6px; }
+    .paper-links a { white-space: nowrap; }
+    #contact a[href^="mailto:"] { overflow-wrap: anywhere; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    footer .container { padding-top: 22px; padding-bottom: 30px; }
+    @media (max-width: 600px) {
+      .container { padding-left: 23px; padding-right: 23px; }
+      .topbar { display: block; padding-top: 17px; padding-bottom: 17px; }
+      nav { gap: 4px 17px; margin-top: 11px; }
+      nav a { font-size: 13px; }
+      .hero { padding-top: 40px; padding-bottom: 28px; }
+      section { padding-top: 24px; padding-bottom: 25px; }
+      h2 { font-size: 24px; }
+      .entry { grid-template-columns: 1fr; gap: 3px; margin-bottom: 19px; }
+      .date { padding-top: 0; }
+      main { padding-bottom: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      header, footer { display: none; }
+      .container { max-width: none; padding: 0; }
+      .hero { padding-top: 0; }
+      section, .entry { break-inside: avoid; }
+      body { font-size: 11pt; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <a class="brand" href="#home">Kento Yamashiro</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Papers</a>
+        <a href="#talks">Talks</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container" id="home">
+    <div class="hero">
+      <h1>Kento Yamashiro</h1>
+      <p class="intro">I am a Ph.D. student in the Graduate School of Mathematics at Nagoya University, where Sho Tanimoto is my official advisor. Shusuke Otabe of Nagoya Institute of Technology serves as my external research supervisor.</p>
+      <p class="intro">My research interests lie in arithmetic geometry, particularly in anabelian geometry, the theory of motives, and <i>p</i>-adic geometry.</p>
+      <p class="intro">I am especially interested in developing a version of anabelian geometry based on Nori fundamental group schemes and in using motives with modulus to construct a theory of ramification for fppf torsors. I am also interested in how prismatic theory relates to the unipotent Nori fundamental group scheme.</p>
+    </div>
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Papers &amp; Preprints</h2>
+      <ul class="entries">
+        <li class="entry">
+          <div class="date">2026</div>
+          <div>
+            <div class="paper-title"><a href="https://arxiv.org/abs/2612.09908">Geometric class field theory and abelianized Nori fundamental gerbes</a></div>
+            <div class="paper-links">
+              <span>Preprint</span>
+              <a href="https://arxiv.org/abs/2612.09908">arXiv:2612.09908</a>
+              <a href="https://arxiv.org/pdf/2612.09908" aria-label="PDF of arXiv:2612.09908">PDF</a>
+            </div>
+            <p class="paper-summary">Geometric class field theory for curves with commutative group scheme coefficients, and a description of their abelianized Nori fundamental gerbes in terms of generalized Jacobians.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section id="talks" aria-labelledby="talks-heading">
+      <h2 id="talks-heading">Talks &amp; Posters</h2>
+      <ul class="entries">
+        <li class="entry">
+          <div class="date">2026</div>
+          <div>
+            <div class="entry-title">Geometric Class Field Theory and the Maximal Abelian Quotient of the Nori Fundamental Gerbe</div>
+            <div class="entry-detail">Waseda Number Theory Seminar, Waseda University, Japan.</div>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="date"><time datetime="2026-08-27">Aug. 27, 2026</time></div>
+          <div>
+            <div class="entry-title">Geometric Class Field Theory and Nori Fundamental Gerbes</div>
+            <div class="entry-detail">33rd Summer School on Number Theory, Nagasaki, Japan. (Poster)</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <ul class="entries">
+        <li class="entry"><div class="date">2026–present</div><div><div class="entry-title">Nagoya University</div><div class="entry-detail">Doctoral program in Mathematics</div></div></li>
+        <li class="entry"><div class="date">2024–2026</div><div><div class="entry-title">Nagoya University</div><div class="entry-detail">Master's program in Mathematics</div></div></li>
+        <li class="entry"><div class="date">2019–2023</div><div><div class="entry-title">Tokyo University of Science</div><div class="entry-detail">Undergraduate studies</div></div></li>
+      </ul>
+      <!-- Upload your CV as cv.pdf and uncomment the following line when ready.
+      <p class="paper-links"><a href="cv.pdf">Curriculum Vitae (PDF)</a></p>
+      -->
+    </section>
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>Graduate School of Mathematics<br>Nagoya University, Japan</p>
+      <p><a href="mailto:yamashiro.kento.x4@s.mail.nagoya-u.ac.jp">yamashiro.kento.x4@<wbr>s.mail.nagoya-u.ac.jp</a></p>
+      <!-- Optional ORCID profile
+      <p><a href="https://orcid.org/YOUR_ORCID">ORCID</a></p>
+      -->
+    </section>
+  </main>
+  <footer><div class="container">&copy; 2026 Kento Yamashiro</div></footer>
+</body>
+</html>
